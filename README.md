@@ -2,6 +2,7 @@
   <summary></summary>
   <h1>sphereto | Student Software Engineer and Developer Portfolio</h1>
 </details>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=sphereto.visitor-badge&logo=github">
 
 
 <!--
